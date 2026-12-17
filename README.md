@@ -44,6 +44,16 @@ Run the interactive CLI menu:
 python cli.py
 ```
 
+## Authors & Context
+
+Developed by a 5-member team from Universidad La Salle México for the **Pi-énsalo 2026** fair at the **Faculty of Sciences, UNAM** in **March 2026**.
+
+- **Angel Santiago Quezada Tapia** ([@AngelQuez06](https://github.com/AngelQuez06))
+- **José Roberto Ángeles Hernández** 
+- **Armando Cortés Zuno**
+- **Rodrigo Gomez Calzada**
+- **Miriam Mattus**
+
 ## Usage & Rights
 
 **All Rights Reserved.** This repository is published for portfolio and reference purposes only. You may inspect it as a guide, but copying, redistributing, or submitting this code as your own work is not permitted without explicit permission.
