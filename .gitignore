@@ -1,0 +1,8 @@
+.vscode/
+__pycache__/
+*.py[cod]
+.venv/
+.DS_Store
+Thumbs.db
+pi_decimals.txt
+pi_binary.txt
