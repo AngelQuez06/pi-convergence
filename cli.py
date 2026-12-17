@@ -99,10 +99,10 @@ def handle_large_output(title: str, data: str, default_filename: str) -> None:
 
 def main() -> None:
     """Run the interactive CLI menu."""
-    gl_cache: dict = {}
+    gl_cache = {}
 
     while True:
-        print("\n=== Convergencia de Pi (CLI) ===")
+        print("\n=== Convergencia de Pi ===")
         print("1. Ejecutar Monte Carlo (Xorshift64)")
         print("2. Ejecutar Gauss-Legendre (resumen y error)")
         print("3. Ver / exportar dígitos decimales")

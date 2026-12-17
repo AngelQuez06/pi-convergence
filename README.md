@@ -1,4 +1,4 @@
-# pi-convergence
+# Pi convergence
 
 A Pi Day comparative project evaluating the convergence and computational trade-offs of approximating $\pi$ using a Xorshift64 + Monte Carlo stochastic model versus the quadratic-convergence Gauss-Legendre algorithm.
 

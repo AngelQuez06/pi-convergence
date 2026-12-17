@@ -95,8 +95,13 @@ def format_magnitude(number: int) -> str:
     if number >= 1_000_000:
         value = number / 1_000_000
         text = f"{value:.1f}".rstrip("0").rstrip(".")
-        unit = "Millón" if text == "1" else "Millones"
+        if text == "1":
+            unit = "Millón"
+        else:
+            unit = "Millones"
+
         return f"{text} {unit}"
+    
     if number >= 1_000:
         value = number / 1_000
         text = f"{value:.1f}".rstrip("0").rstrip(".")
